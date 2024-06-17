@@ -77,6 +77,7 @@ nvcc hello.cu -o hello
 # 4. Installing XT-neighbor (~2 minutes)
 
 ```bash
+# expect no error
 git clone https://github.com/heartnetkung/XT-neighbor.git
 mkdir -p XT-neighbor/2.0/build
 cd XT-neighbor/2.0/build; cmake ..;make
